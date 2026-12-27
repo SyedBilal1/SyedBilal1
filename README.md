@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img alt="Syed Bilal Hussain — SyedBilal1 Profile Banner" src="./assets/hero-light.svg" width="100%">
+  <img alt="Syed Bilal Hussain — Principal Software Engineer & Software Architect" src="./assets/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -35,6 +35,13 @@
 </div>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg">
+  <img alt="Career Experience Timeline (2013 – Present)" src="./assets/experience-light.svg" width="100%">
+</picture>
+
+<br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
   <img alt="Flagship Projects & Repositories" src="./assets/projects-light.svg" width="100%">
 </picture>
@@ -43,7 +50,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img alt="Core Engineering Stack & Workstation" src="./assets/stack-light.svg" width="100%">
+  <img alt="Core Engineering Stack, GIS & Workstation" src="./assets/stack-light.svg" width="100%">
 </picture>
 
 <br/>

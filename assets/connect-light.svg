@@ -6,9 +6,10 @@
       <stop offset="55%" stop-color="#0284c7" />
       <stop offset="100%" stop-color="#4f46e5" />
     </linearGradient>
-    <linearGradient id="con_btn" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="con_vert" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#0f766e" />
-      <stop offset="100%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#4f46e5" />
     </linearGradient>
     <radialGradient id="con_glow1" cx="85%" cy="18%" r="45%">
       <stop offset="0%" stop-color="rgba(15,118,110,0.12)" stop-opacity="1"/>

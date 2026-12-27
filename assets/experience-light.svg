@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="516" viewBox="0 0 1200 516" role="img" aria-label="Career Experience Timeline">
+
+  <defs>
+    <linearGradient id="exp_accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="55%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="exp_vert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="50%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <radialGradient id="exp_glow1" cx="85%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="rgba(15,118,110,0.12)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="rgba(15,118,110,0.12)" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="exp_glow2" cx="12%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="rgba(2,132,199,0.10)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="rgba(2,132,199,0.10)" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="exp_dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="rgba(100,116,139,0.14)"/>
+    </pattern>
+    <filter id="exp_out" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="9" dy="9" stdDeviation="9" flood-color="#b4c3d2" flood-opacity="0.88"/>
+      <feDropShadow dx="-8" dy="-8" stdDeviation="8" flood-color="#ffffff" flood-opacity="0.85"/>
+    </filter>
+    <filter id="exp_outSm" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="5" dy="5" stdDeviation="5" flood-color="#b4c3d2" flood-opacity="0.8"/>
+      <feDropShadow dx="-4" dy="-4" stdDeviation="4" flood-color="#ffffff" flood-opacity="0.8"/>
+    </filter>
+    <filter id="exp_in" x="-10%" y="-10%" width="120%" height="120%">
+      <feOffset dx="3" dy="3"/>
+      <feGaussianBlur stdDeviation="3" result="offset-blur"/>
+      <feComposite operator="out" in="SourceGraphic" in2="offset-blur" result="inverse"/>
+      <feFlood flood-color="#b4c3d2" flood-opacity="0.78" result="color"/>
+      <feComposite operator="in" in="color" in2="inverse" result="shadow"/>
+      <feComposite operator="over" in="shadow" in2="SourceGraphic"/>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="516" rx="28" fill="#e4ebf1"/>
+  <text x="38" y="38" class="sans" font-size="13" font-weight="800" fill="#64748b" letter-spacing="1.2">CAREER EXPERIENCE TIMELINE (2013 – PRESENT)</text>
+  <text x="1166" y="38" text-anchor="end" class="mono" font-size="11.2" font-weight="600" fill="#0f766e">10+ Years · Full-Stack &amp; GIS Leadership</text>
+
+  <!-- Vertical gradient timeline rails -->
+  <line x1="38" y1="84" x2="38" y2="444" stroke="url(#exp_vert)" stroke-width="2.5" opacity="0.55"/>
+  <line x1="618" y1="84" x2="618" y2="444" stroke="url(#exp_vert)" stroke-width="2.5" opacity="0.55"/>
+
+  
+  <g transform="translate(56, 66)">
+    <circle cx="-18" cy="24" r="6" fill="#0f766e" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">Big Entities</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#0f766e">Aug 2025 – Present</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">Principal Software Engineer (Team Lead)</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Lahore</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">Reinsurance Pricing System · .NET microservices, Microsoft Service Fabric &amp; Angular 20.</text>
+  </g>
+  <g transform="translate(56, 152)">
+    <circle cx="-18" cy="24" r="6" fill="#0284c7" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">HTMA Pvt. Ltd.</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#0284c7">Jul 2024 – Jul 2025</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">Software Architect Consultant</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Pakistan</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">Cadastral Mapping &amp; Land Record Management · GIS, .NET Core, SQL Server &amp; Angular.</text>
+  </g>
+  <g transform="translate(56, 238)">
+    <circle cx="-18" cy="24" r="6" fill="#4f46e5" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">Systems Limited</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#4f46e5">Feb 2024 – Aug 2024</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">Sr. Consultant Development GIS</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Lahore</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">Biometric payload encryption, time-span embedding &amp; anti-spoofing code security.</text>
+  </g>
+  <g transform="translate(56, 324)">
+    <circle cx="-18" cy="24" r="6" fill="#0f766e" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">PULSE Project</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#0f766e">Mar 2023 – Nov 2023</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">Senior Software Developer GIS</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Lahore</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">NADRA biometric auth, ArcGIS Enterprise, MariaDB/SQL Server sync &amp; IIS SSL.</text>
+  </g>
+  <g transform="translate(56, 410)">
+    <circle cx="-18" cy="24" r="6" fill="#0284c7" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">PDMA Punjab</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#0284c7">Oct 2020 – Sep 2022</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">Sr. Software Developer GIS / Sr. GIS Dev</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Lahore · 2 yrs</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">Flood Inundation Model, Smog/Brick-Kiln Dashboards, SLMIS &amp; District GIS Atlases.</text>
+  </g>
+  <g transform="translate(636, 66)">
+    <circle cx="-18" cy="24" r="6" fill="#4f46e5" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">Avanceon ME &amp; SA</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#4f46e5">Oct 2018 – Apr 2019</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">GIS Developer</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Qatar</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">ArcGIS Enterprise collaboration, REST geoprocessing tasks &amp; Web GIS integration.</text>
+  </g>
+  <g transform="translate(636, 152)">
+    <circle cx="-18" cy="24" r="6" fill="#0f766e" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">DG Mines &amp; Minerals</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#0f766e">Jan 2018 – Jun 2018</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">Web-GIS Development Officer</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Lahore</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">ArcGIS Enterprise management, web mapping &amp; geoprocessing automation tools.</text>
+  </g>
+  <g transform="translate(636, 238)">
+    <circle cx="-18" cy="24" r="6" fill="#0284c7" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">Pakistan Met. Dept.</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#0284c7">Sep 2016 – Dec 2017</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">Computer Programmer GIS</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Lahore</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">ASP.NET MVC Indus catchment cloud tracker, rainfall analytics &amp; GeoServer.</text>
+  </g>
+  <g transform="translate(636, 324)">
+    <circle cx="-18" cy="24" r="6" fill="#4f46e5" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#e6edf3" stroke="rgba(255,255,255,0.8)" stroke-width="1" filter="url(#exp_outSm)"/>
+    <text x="18" y="25" class="sans" font-size="14.5" font-weight="800" fill="#0f172a">The Urban Unit</text>
+    <text x="512" y="24" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#4f46e5">Jun 2013 – Aug 2015</text>
+    <text x="18" y="42" class="sans" font-size="11.8" font-weight="700" fill="#0284c7">GIS Research Assistant / GIS Professional</text>
+    <text x="512" y="42" text-anchor="end" class="sans" font-size="10.5" fill="#64748b">Lahore · 2y 3m</text>
+    <text x="18" y="60" class="sans" font-size="11.2" fill="#475569">PCGIP, LRMIS &amp; UIPT land record/property tax geo-rectification &amp; Geo-Databases.</text>
+  </g>
+  
+  <g transform="translate(636, 410)">
+    <circle cx="-18" cy="24" r="6" fill="#0f766e" stroke="#e6edf3" stroke-width="2.5"/>
+    <rect width="530" height="72" rx="15" fill="#dde5ed" filter="url(#exp_in)"/>
+    <text x="18" y="24" class="sans" font-size="11" font-weight="800" fill="#0f766e" letter-spacing="0.8">EDUCATION &amp; CERTIFICATIONS</text>
+    <text x="18" y="43" class="sans" font-size="12.2" font-weight="700" fill="#0f172a">MSc GIS — University of the Punjab (2010–2012)</text>
+    <text x="18" y="60" class="sans" font-size="11" fill="#475569">Certs: Python in ArcGIS Desktop · Basic Hydrology · Natural Capital · ArcGIS 10.1</text>
+  </g>
+</svg>
