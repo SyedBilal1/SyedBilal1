@@ -1,10 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-label="Core Tech Stack">
 
   <defs>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f766e" />
-      <stop offset="100%" stop-color="#0369a1" />
-    </linearGradient>
     <filter id="neuOut" x="-15%" y="-15%" width="130%" height="130%">
       <feDropShadow dx="8" dy="8" stdDeviation="8" flood-color="#b8c6d4" flood-opacity="0.85"/>
       <feDropShadow dx="-8" dy="-8" stdDeviation="8" flood-color="#ffffff" flood-opacity="0.9"/>

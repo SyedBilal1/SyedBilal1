@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Quick Links and Connect">
+
+  <defs>
+    <filter id="neuOut" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="8" dy="8" stdDeviation="8" flood-color="#151a22" flood-opacity="0.85"/>
+      <feDropShadow dx="-8" dy="-8" stdDeviation="8" flood-color="#313a4a" flood-opacity="0.9"/>
+    </filter>
+    <filter id="neuOutSm" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="4" dy="4" stdDeviation="4" flood-color="#151a22" flood-opacity="0.78"/>
+      <feDropShadow dx="-4" dy="-4" stdDeviation="4" flood-color="#313a4a" flood-opacity="0.82"/>
+    </filter>
+    <filter id="neuIn" x="-10%" y="-10%" width="120%" height="120%">
+      <feOffset dx="3" dy="3"/>
+      <feGaussianBlur stdDeviation="3" result="offset-blur"/>
+      <feComposite operator="out" in="SourceGraphic" in2="offset-blur" result="inverse"/>
+      <feFlood flood-color="#151a22" flood-opacity="0.75" result="color"/>
+      <feComposite operator="in" in="color" in2="inverse" result="shadow"/>
+      <feComposite operator="over" in="shadow" in2="SourceGraphic"/>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="270" rx="28" fill="#232934"/>
+  <text x="42" y="36" class="sans" font-size="14" font-weight="700" fill="#8596ab" letter-spacing="0.8">QUICK LINKS &amp; CONNECT</text>
+  
+  <g transform="translate(36, 56)">
+    <rect width="264" height="82" rx="16" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
+    <circle cx="22" cy="24" r="4" fill="#2dd4bf"/>
+    <text x="33" y="28" class="sans" font-size="10.5" font-weight="800" fill="#8596ab" letter-spacing="0.7">GITHUB</text>
+    <text x="20" y="51" class="sans" font-size="15.5" font-weight="800" fill="#edf2f7">AgentGovernance</text>
+    <text x="20" y="69" class="sans" font-size="11.5" fill="#a8b6c8">AI governance &amp; skill routing</text>
+  </g>
+  <g transform="translate(324, 56)">
+    <rect width="264" height="82" rx="16" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
+    <circle cx="22" cy="24" r="4" fill="#512bd4"/>
+    <text x="33" y="28" class="sans" font-size="10.5" font-weight="800" fill="#8596ab" letter-spacing="0.7">NUGET / .NET 11</text>
+    <text x="20" y="51" class="sans" font-size="15.5" font-weight="800" fill="#edf2f7">BuildingBlocks</text>
+    <text x="20" y="69" class="sans" font-size="11.5" fill="#a8b6c8">SharedFoundation class library</text>
+  </g>
+  <g transform="translate(612, 56)">
+    <rect width="264" height="82" rx="16" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
+    <circle cx="22" cy="24" r="4" fill="#38bdf8"/>
+    <text x="33" y="28" class="sans" font-size="10.5" font-weight="800" fill="#8596ab" letter-spacing="0.7">LIVE WEB APP</text>
+    <text x="20" y="51" class="sans" font-size="15.5" font-weight="800" fill="#edf2f7">Solar Planner</text>
+    <text x="20" y="69" class="sans" font-size="11.5" fill="#a8b6c8">Leaflet GIS · Open-Meteo</text>
+  </g>
+  <g transform="translate(900, 56)">
+    <rect width="264" height="82" rx="16" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
+    <circle cx="22" cy="24" r="4" fill="#2dd4bf"/>
+    <text x="33" y="28" class="sans" font-size="10.5" font-weight="800" fill="#8596ab" letter-spacing="0.7">PORTFOLIO</text>
+    <text x="20" y="51" class="sans" font-size="15.5" font-weight="800" fill="#edf2f7">syedbilal1.github.io</text>
+    <text x="20" y="69" class="sans" font-size="11.5" fill="#a8b6c8">Interactive neumorphic UI</text>
+  </g>
+  <g transform="translate(36, 158)">
+    <rect width="264" height="82" rx="16" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
+    <circle cx="22" cy="24" r="4" fill="#38bdf8"/>
+    <text x="33" y="28" class="sans" font-size="10.5" font-weight="800" fill="#8596ab" letter-spacing="0.7">LINKEDIN</text>
+    <text x="20" y="51" class="sans" font-size="15.5" font-weight="800" fill="#edf2f7">in/syedbilal1</text>
+    <text x="20" y="69" class="sans" font-size="11.5" fill="#a8b6c8">Professional profile &amp; network</text>
+  </g>
+  <g transform="translate(324, 158)">
+    <rect width="264" height="82" rx="16" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
+    <circle cx="22" cy="24" r="4" fill="#ef4444"/>
+    <text x="33" y="28" class="sans" font-size="10.5" font-weight="800" fill="#8596ab" letter-spacing="0.7">YOUTUBE</text>
+    <text x="20" y="51" class="sans" font-size="15.5" font-weight="800" fill="#edf2f7">@gisdevops7665</text>
+    <text x="20" y="69" class="sans" font-size="11.5" fill="#a8b6c8">GIS &amp; DevOps walkthroughs</text>
+  </g>
+  <g transform="translate(612, 158)">
+    <rect width="264" height="82" rx="16" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
+    <circle cx="22" cy="24" r="4" fill="#2dd4bf"/>
+    <text x="33" y="28" class="sans" font-size="10.5" font-weight="800" fill="#8596ab" letter-spacing="0.7">WEBSITE</text>
+    <text x="20" y="51" class="sans" font-size="15.5" font-weight="800" fill="#edf2f7">bit.ly/sbilal</text>
+    <text x="20" y="69" class="sans" font-size="11.5" fill="#a8b6c8">Short link &amp; resources</text>
+  </g>
+  <g transform="translate(900, 158)">
+    <rect width="264" height="82" rx="16" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
+    <circle cx="22" cy="24" r="4" fill="#38bdf8"/>
+    <text x="33" y="28" class="sans" font-size="10.5" font-weight="800" fill="#8596ab" letter-spacing="0.7">EMAIL</text>
+    <text x="20" y="51" class="sans" font-size="15.5" font-weight="800" fill="#edf2f7">bilal_sh@msn.com</text>
+    <text x="20" y="69" class="sans" font-size="11.5" fill="#a8b6c8">Direct contact &amp; collaboration</text>
+  </g>
+</svg>

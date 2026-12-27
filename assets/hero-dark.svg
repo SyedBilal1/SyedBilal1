@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Bilal Hussain — SyedBilal1 Profile Banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Syed Bilal Hussain Profile Banner">
 
   <defs>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2dd4bf" />
-      <stop offset="100%" stop-color="#38bdf8" />
-    </linearGradient>
     <filter id="neuOut" x="-15%" y="-15%" width="130%" height="130%">
       <feDropShadow dx="8" dy="8" stdDeviation="8" flood-color="#151a22" flood-opacity="0.85"/>
       <feDropShadow dx="-8" dy="-8" stdDeviation="8" flood-color="#313a4a" flood-opacity="0.9"/>
@@ -27,43 +23,26 @@
     </style>
   </defs>
 
-  <!-- Background -->
   <rect width="1200" height="310" rx="28" fill="#232934"/>
-
-  <!-- Main raised card -->
   <rect x="28" y="28" width="1144" height="254" rx="24" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1.2" filter="url(#neuOut)"/>
-
-  <!-- Left Info -->
   <g transform="translate(72, 68)">
-    <!-- Status Pill -->
     <rect x="0" y="0" width="236" height="30" rx="15" fill="rgba(45,212,191,0.14)"/>
     <circle cx="16" cy="15" r="4.5" fill="#2dd4bf"/>
     <text x="29" y="19.5" class="sans" font-size="12.5" font-weight="700" fill="#2dd4bf">Senior Software Engineer · Team Lead</text>
-
-    <!-- Name -->
-    <text x="0" y="84" class="sans" font-size="48" font-weight="800" fill="#edf2f7" letter-spacing="-1">Bilal Hussain</text>
-    <text x="0" y="114" class="mono" font-size="16" font-weight="600" fill="#8596ab">@SyedBilal1 · Lahore, Pakistan</text>
-
-    <!-- Subtitle -->
-    <text x="0" y="150" class="sans" font-size="16" font-weight="500" fill="#a8b6c8">Enterprise backend &amp; full-stack architect specializing in .NET 11, C# 15,</text>
-    <text x="0" y="173" class="sans" font-size="16" font-weight="500" fill="#a8b6c8">Angular 20/21, Python, GIS web apps &amp; AI coding governance tooling.</text>
+    <text x="0" y="84" class="sans" font-size="44" font-weight="800" fill="#edf2f7" letter-spacing="-1">Syed Bilal Hussain</text>
+    <text x="0" y="114" class="mono" font-size="15.5" font-weight="600" fill="#8596ab">@SyedBilal1 · Big Entities · Lahore, Pakistan</text>
+    <text x="0" y="150" class="sans" font-size="15.5" font-weight="500" fill="#a8b6c8">Enterprise backend &amp; full-stack architect specializing in .NET 11, C# 15,</text>
+    <text x="0" y="173" class="sans" font-size="15.5" font-weight="500" fill="#a8b6c8">Angular 20/21, Python, GIS web apps &amp; AI coding governance tooling.</text>
   </g>
-
-  <!-- Right Emblem + Stats -->
   <g transform="translate(868, 60)">
     <rect x="0" y="0" width="260" height="190" rx="20" fill="#1d222c" filter="url(#neuIn)"/>
-    <!-- Metric 1 -->
     <text x="24" y="48" class="sans" font-size="28" font-weight="800" fill="#2dd4bf">105</text>
     <text x="24" y="68" class="sans" font-size="12" font-weight="600" fill="#8596ab">dotnet/skills plugins</text>
-    <!-- Metric 2 -->
     <text x="148" y="48" class="sans" font-size="28" font-weight="800" fill="#38bdf8">12</text>
     <text x="148" y="68" class="sans" font-size="12" font-weight="600" fill="#8596ab">Skill collections</text>
-    <!-- Divider -->
     <line x1="24" y1="90" x2="236" y2="90" stroke="#8596ab" stroke-opacity="0.22" stroke-width="1"/>
-    <!-- Metric 3 -->
     <text x="24" y="132" class="sans" font-size="28" font-weight="800" fill="#edf2f7">9</text>
     <text x="24" y="152" class="sans" font-size="12" font-weight="600" fill="#8596ab">Enterprise skills</text>
-    <!-- Metric 4 -->
     <text x="148" y="132" class="sans" font-size="26" font-weight="800" fill="#edf2f7">.NET 11</text>
     <text x="148" y="152" class="sans" font-size="12" font-weight="600" fill="#8596ab">Primary runtime</text>
   </g>
