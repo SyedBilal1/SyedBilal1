@@ -1,19 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="366" viewBox="0 0 1200 366" role="img" aria-label="Featured Projects">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="442" viewBox="0 0 1200 442" role="img" aria-label="Flagship Projects and Repositories">
 
   <defs>
-    <filter id="neuOut" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="8" dy="8" stdDeviation="8" flood-color="#151a22" flood-opacity="0.85"/>
-      <feDropShadow dx="-8" dy="-8" stdDeviation="8" flood-color="#313a4a" flood-opacity="0.9"/>
+    <linearGradient id="proj_accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="proj_btn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <radialGradient id="proj_glow1" cx="85%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="rgba(45,212,191,0.14)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="rgba(45,212,191,0.14)" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="proj_glow2" cx="12%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="rgba(56,189,248,0.12)" stop-opacity="1"/>
+      <stop offset="100%" stop-color="rgba(56,189,248,0.12)" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="proj_dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="rgba(148,163,184,0.09)"/>
+    </pattern>
+    <filter id="proj_out" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="9" dy="9" stdDeviation="9" flood-color="#12161e" flood-opacity="0.88"/>
+      <feDropShadow dx="-8" dy="-8" stdDeviation="8" flood-color="#2d3647" flood-opacity="0.85"/>
     </filter>
-    <filter id="neuOutSm" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="4" dy="4" stdDeviation="4" flood-color="#151a22" flood-opacity="0.78"/>
-      <feDropShadow dx="-4" dy="-4" stdDeviation="4" flood-color="#313a4a" flood-opacity="0.82"/>
+    <filter id="proj_outSm" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="5" dy="5" stdDeviation="5" flood-color="#12161e" flood-opacity="0.8"/>
+      <feDropShadow dx="-4" dy="-4" stdDeviation="4" flood-color="#2d3647" flood-opacity="0.8"/>
     </filter>
-    <filter id="neuIn" x="-10%" y="-10%" width="120%" height="120%">
+    <filter id="proj_in" x="-10%" y="-10%" width="120%" height="120%">
       <feOffset dx="3" dy="3"/>
       <feGaussianBlur stdDeviation="3" result="offset-blur"/>
       <feComposite operator="out" in="SourceGraphic" in2="offset-blur" result="inverse"/>
-      <feFlood flood-color="#151a22" flood-opacity="0.75" result="color"/>
+      <feFlood flood-color="#12161e" flood-opacity="0.78" result="color"/>
       <feComposite operator="in" in="color" in2="inverse" result="shadow"/>
       <feComposite operator="over" in="shadow" in2="SourceGraphic"/>
     </filter>
@@ -23,47 +43,98 @@
     </style>
   </defs>
 
-  <rect width="1200" height="366" rx="28" fill="#232934"/>
-  <text x="42" y="38" class="sans" font-size="15" font-weight="700" fill="#8596ab" letter-spacing="0.8">FLAGSHIP PROJECTS &amp; REPOSITORIES</text>
+  <rect width="1200" height="442" rx="28" fill="#1e2430"/>
+  <text x="38" y="38" class="sans" font-size="13" font-weight="800" fill="#7d90a8" letter-spacing="1.2">FLAGSHIP PROJECTS &amp; REPOSITORIES</text>
+  <text x="1162" y="38" text-anchor="end" class="sans" font-size="12" font-weight="600" fill="#2dd4bf">5 Active Builds</text>
   
-  <g transform="translate(36, 56)">
-    <rect width="550" height="128" rx="18" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
-    <text x="24" y="38" class="sans" font-size="19" font-weight="800" fill="#edf2f7">AgentGovernance</text>
-    <rect x="412" y="18" width="114" height="26" rx="13" fill="rgba(45,212,191,0.14)"/>
-    <text x="469" y="35" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2dd4bf">AI Governance</text>
-    <text x="24" y="68" class="sans" font-size="13.5" fill="#a8b6c8">Cross-stack AI coding governance &amp; skill-routing hub combining</text>
-    <text x="24" y="87" class="sans" font-size="13.5" fill="#a8b6c8">105 dotnet/skills, 9 enterprise .NET 11 skills &amp; 12 vendored sets.</text>
-    <circle cx="30" cy="108" r="5" fill="#2dd4bf"/>
-    <text x="42" y="112" class="mono" font-size="11.5" font-weight="600" fill="#8596ab">Shell · PowerShell · Markdown</text>
+  <g transform="translate(32, 60)">
+    <rect width="556" height="134" rx="20" fill="#222936" stroke="rgba(255,255,255,0.07)" stroke-width="1" filter="url(#proj_outSm)"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="#2dd4bf" opacity="0.85"/>
+    <!-- Icon badge -->
+    <rect x="22" y="20" width="38" height="38" rx="12" fill="#1a202b" filter="url(#proj_in)"/>
+    <g transform="translate(29, 27)" stroke="#2dd4bf" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></g>
+
+    <text x="72" y="38" class="sans" font-size="18.5" font-weight="800" fill="#f1f5f9">AgentGovernance</text>
+    <rect x="410" y="20" width="124" height="24" rx="12" fill="rgba(45,212,191,0.13)"/>
+    <text x="472" y="36" text-anchor="middle" class="sans" font-size="10" font-weight="800" fill="#2dd4bf" letter-spacing="0.4">AI GOVERNANCE</text>
+
+    <text x="22" y="76" class="sans" font-size="13.2" font-weight="500" fill="#9fb0c6">Cross-stack AI coding governance &amp; skill-routing hub</text>
+    <text x="22" y="95" class="sans" font-size="13.2" font-weight="500" fill="#9fb0c6">105 dotnet/skills, 9 enterprise .NET 11 skills &amp; 12 vendored sets.</text>
+
+    <circle cx="27" cy="115" r="4.5" fill="#2dd4bf"/>
+    <text x="39" y="119" class="mono" font-size="11.2" font-weight="600" fill="#7d90a8">Shell · PowerShell · Markdown</text>
+    <!-- Subtle pill bar right -->
+    <rect x="414" y="112" width="120" height="5" rx="2.5" fill="#161b24"/>
+    <rect x="414" y="112" width="110" height="5" rx="2.5" fill="#2dd4bf" opacity="0.85"/>
   </g>
-  <g transform="translate(614, 56)">
-    <rect width="550" height="128" rx="18" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
-    <text x="24" y="38" class="sans" font-size="19" font-weight="800" fill="#edf2f7">BuildingBlocks</text>
-    <rect x="412" y="18" width="114" height="26" rx="13" fill="rgba(45,212,191,0.14)"/>
-    <text x="469" y="35" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2dd4bf">.NET / C#</text>
-    <text x="24" y="68" class="sans" font-size="13.5" fill="#a8b6c8">Standalone open-source .NET 11 cross-cutting class library</text>
-    <text x="24" y="87" class="sans" font-size="13.5" fill="#a8b6c8">published via GitHub Packages with NetTopologySuite GIS.</text>
-    <circle cx="30" cy="108" r="5" fill="#512bd4"/>
-    <text x="42" y="112" class="mono" font-size="11.5" font-weight="600" fill="#8596ab">C# 15 · .NET 11 · NuGet</text>
+  <g transform="translate(612, 60)">
+    <rect width="556" height="134" rx="20" fill="#222936" stroke="rgba(255,255,255,0.07)" stroke-width="1" filter="url(#proj_outSm)"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="#818cf8" opacity="0.85"/>
+    <!-- Icon badge -->
+    <rect x="22" y="20" width="38" height="38" rx="12" fill="#1a202b" filter="url(#proj_in)"/>
+    <g transform="translate(29, 27)" stroke="#818cf8" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></g>
+
+    <text x="72" y="38" class="sans" font-size="18.5" font-weight="800" fill="#f1f5f9">BuildingBlocks</text>
+    <rect x="410" y="20" width="124" height="24" rx="12" fill="rgba(45,212,191,0.13)"/>
+    <text x="472" y="36" text-anchor="middle" class="sans" font-size="10" font-weight="800" fill="#818cf8" letter-spacing="0.4">.NET 11 · NUGET</text>
+
+    <text x="22" y="76" class="sans" font-size="13.2" font-weight="500" fill="#9fb0c6">Standalone open-source cross-cutting foundation library</text>
+    <text x="22" y="95" class="sans" font-size="13.2" font-weight="500" fill="#9fb0c6">Published via GitHub Packages with NetTopologySuite GIS.</text>
+
+    <circle cx="27" cy="115" r="4.5" fill="#818cf8"/>
+    <text x="39" y="119" class="mono" font-size="11.2" font-weight="600" fill="#7d90a8">C# 15 · .NET 11 · NetTopologySuite</text>
+    <!-- Subtle pill bar right -->
+    <rect x="414" y="112" width="120" height="5" rx="2.5" fill="#161b24"/>
+    <rect x="414" y="112" width="96" height="5" rx="2.5" fill="#818cf8" opacity="0.85"/>
   </g>
-  <g transform="translate(36, 206)">
-    <rect width="550" height="128" rx="18" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
-    <text x="24" y="38" class="sans" font-size="19" font-weight="800" fill="#edf2f7">Solar Planner</text>
-    <rect x="412" y="18" width="114" height="26" rx="13" fill="rgba(45,212,191,0.14)"/>
-    <text x="469" y="35" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2dd4bf">Web / GIS</text>
-    <text x="24" y="68" class="sans" font-size="13.5" fill="#a8b6c8">GIS-based residential &amp; enterprise solar rooftop planning app</text>
-    <text x="24" y="87" class="sans" font-size="13.5" fill="#a8b6c8">built with Leaflet, .NET &amp; Open-Meteo irradiance data on Render.</text>
-    <circle cx="30" cy="108" r="5" fill="#38bdf8"/>
-    <text x="42" y="112" class="mono" font-size="11.5" font-weight="600" fill="#8596ab">Leaflet · .NET · Open-Meteo</text>
+  <g transform="translate(32, 214)">
+    <rect width="556" height="134" rx="20" fill="#222936" stroke="rgba(255,255,255,0.07)" stroke-width="1" filter="url(#proj_outSm)"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="#38bdf8" opacity="0.85"/>
+    <!-- Icon badge -->
+    <rect x="22" y="20" width="38" height="38" rx="12" fill="#1a202b" filter="url(#proj_in)"/>
+    <g transform="translate(29, 27)" stroke="#38bdf8" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"/></g>
+
+    <text x="72" y="38" class="sans" font-size="18.5" font-weight="800" fill="#f1f5f9">Solar Planner</text>
+    <rect x="410" y="20" width="124" height="24" rx="12" fill="rgba(45,212,191,0.13)"/>
+    <text x="472" y="36" text-anchor="middle" class="sans" font-size="10" font-weight="800" fill="#38bdf8" letter-spacing="0.4">WEB · GIS</text>
+
+    <text x="22" y="76" class="sans" font-size="13.2" font-weight="500" fill="#9fb0c6">Residential &amp; enterprise solar rooftop planning web app</text>
+    <text x="22" y="95" class="sans" font-size="13.2" font-weight="500" fill="#9fb0c6">Built with Leaflet, .NET &amp; Open-Meteo irradiance data on Render.</text>
+
+    <circle cx="27" cy="115" r="4.5" fill="#38bdf8"/>
+    <text x="39" y="119" class="mono" font-size="11.2" font-weight="600" fill="#7d90a8">Leaflet · .NET · Open-Meteo</text>
+    <!-- Subtle pill bar right -->
+    <rect x="414" y="112" width="120" height="5" rx="2.5" fill="#161b24"/>
+    <rect x="414" y="112" width="91" height="5" rx="2.5" fill="#38bdf8" opacity="0.85"/>
   </g>
-  <g transform="translate(614, 206)">
-    <rect width="550" height="128" rx="18" fill="#232934" stroke="rgba(255,255,255,0.06)" stroke-width="1" filter="url(#neuOutSm)"/>
-    <text x="24" y="38" class="sans" font-size="19" font-weight="800" fill="#edf2f7">WorkOut Done</text>
-    <rect x="412" y="18" width="114" height="26" rx="13" fill="rgba(45,212,191,0.14)"/>
-    <text x="469" y="35" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2dd4bf">Mobile</text>
-    <text x="24" y="68" class="sans" font-size="13.5" fill="#a8b6c8">Cross-platform mobile fitness &amp; nutrition app with 3D humanoid</text>
-    <text x="24" y="87" class="sans" font-size="13.5" fill="#a8b6c8">exercise animations, BMI meal planning &amp; workout timers.</text>
-    <circle cx="30" cy="108" r="5" fill="#2dd4bf"/>
-    <text x="42" y="112" class="mono" font-size="11.5" font-weight="600" fill="#8596ab">Mobile · 3D Animations · Timers</text>
+  <g transform="translate(612, 214)">
+    <rect width="556" height="134" rx="20" fill="#222936" stroke="rgba(255,255,255,0.07)" stroke-width="1" filter="url(#proj_outSm)"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="#2dd4bf" opacity="0.85"/>
+    <!-- Icon badge -->
+    <rect x="22" y="20" width="38" height="38" rx="12" fill="#1a202b" filter="url(#proj_in)"/>
+    <g transform="translate(29, 27)" stroke="#2dd4bf" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></g>
+
+    <text x="72" y="38" class="sans" font-size="18.5" font-weight="800" fill="#f1f5f9">WorkOut Done</text>
+    <rect x="410" y="20" width="124" height="24" rx="12" fill="rgba(45,212,191,0.13)"/>
+    <text x="472" y="36" text-anchor="middle" class="sans" font-size="10" font-weight="800" fill="#2dd4bf" letter-spacing="0.4">MOBILE APP</text>
+
+    <text x="22" y="76" class="sans" font-size="13.2" font-weight="500" fill="#9fb0c6">Cross-platform fitness &amp; nutrition companion app</text>
+    <text x="22" y="95" class="sans" font-size="13.2" font-weight="500" fill="#9fb0c6">Features 3D humanoid animations, BMI meal plans &amp; timers.</text>
+
+    <circle cx="27" cy="115" r="4.5" fill="#2dd4bf"/>
+    <text x="39" y="119" class="mono" font-size="11.2" font-weight="600" fill="#7d90a8">Mobile · 3D Animations · Timers</text>
+    <!-- Subtle pill bar right -->
+    <rect x="414" y="112" width="120" height="5" rx="2.5" fill="#161b24"/>
+    <rect x="414" y="112" width="86" height="5" rx="2.5" fill="#2dd4bf" opacity="0.85"/>
+  </g>
+
+  <!-- Full-width 5th project highlight bar: State Management -->
+  <g transform="translate(32, 366)">
+    <rect width="1136" height="54" rx="16" fill="#1a202b" filter="url(#proj_in)"/>
+    <circle cx="26" cy="27" r="5" fill="#38bdf8"/>
+    <text x="42" y="32" class="sans" font-size="14.5" font-weight="800" fill="#f1f5f9">State Management</text>
+    <text x="192" y="32" class="sans" font-size="13" font-weight="500" fill="#9fb0c6">Property &amp; tenant administration app with customizable rent receipts and in-app contract preview modals.</text>
+    <rect x="980" y="15" width="136" height="24" rx="12" fill="rgba(56,189,248,0.13)"/>
+    <text x="1048" y="31" text-anchor="middle" class="sans" font-size="10.2" font-weight="800" fill="#38bdf8" letter-spacing="0.4">FULL-STACK · 2026</text>
   </g>
 </svg>

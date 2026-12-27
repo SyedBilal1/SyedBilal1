@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="52" viewBox="0 0 194 52" role="img" aria-label="AgentGovernance">
+  <defs>
+    <linearGradient id="pb_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="pb_out" x="-15%" y="-25%" width="130%" height="150%">
+      <feDropShadow dx="3" dy="4" stdDeviation="4" flood-color="#12161e" flood-opacity="0.82"/>
+      <feDropShadow dx="-2" dy="-2" stdDeviation="3" flood-color="#2d3647" flood-opacity="0.78"/>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="186" height="44" rx="14" fill="#222936" stroke="rgba(255,255,255,0.07)" stroke-width="1" filter="url(#pb_out)"/>
+  <g transform="translate(18, 17)" stroke="#2dd4bf" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 16s6-3 6-8V2.5L8 0 2 2.5V8c0 5 6 8 6 8z"/>
+  </g>
+  <text x="44" y="25" class="sans" font-size="13" font-weight="800" fill="#f1f5f9">AgentGovernance</text>
+  <text x="44" y="39" class="sans" font-size="10.2" font-weight="600" fill="#7d90a8">AI skill router</text>
+</svg>

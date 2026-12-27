@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="52" viewBox="0 0 186 52" role="img" aria-label="BuildingBlocks">
+  <defs>
+    <linearGradient id="pb_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="pb_out" x="-15%" y="-25%" width="130%" height="150%">
+      <feDropShadow dx="3" dy="4" stdDeviation="4" flood-color="#12161e" flood-opacity="0.82"/>
+      <feDropShadow dx="-2" dy="-2" stdDeviation="3" flood-color="#2d3647" flood-opacity="0.78"/>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="178" height="44" rx="14" fill="#222936" stroke="rgba(255,255,255,0.07)" stroke-width="1" filter="url(#pb_out)"/>
+  <g transform="translate(18, 17)" stroke="#818cf8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 11V5a1.5 1.5 0 0 0-.7-1.3L8.7.5a1.5 1.5 0 0 0-1.4 0L1.7 3.7A1.5 1.5 0 0 0 1 5v6a1.5 1.5 0 0 0 .7 1.3l5.6 3.2a1.5 1.5 0 0 0 1.4 0l5.6-3.2a1.5 1.5 0 0 0 .7-1.3z"/>
+  </g>
+  <text x="44" y="25" class="sans" font-size="13" font-weight="800" fill="#f1f5f9">BuildingBlocks</text>
+  <text x="44" y="39" class="sans" font-size="10.2" font-weight="600" fill="#7d90a8">.NET 11 NuGet</text>
+</svg>

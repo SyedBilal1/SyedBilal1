@@ -5,12 +5,32 @@
   <img alt="Syed Bilal Hussain — SyedBilal1 Profile Banner" src="./assets/hero-light.svg" width="100%">
 </picture>
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0f766e?style=for-the-badge&logo=githubpages&logoColor=white)](https://syedbilal1.github.io)
-[![AgentGovernance](https://img.shields.io/badge/AgentGovernance-Repo-0369a1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SyedBilal1/AgentGovernance)
-[![BuildingBlocks](https://img.shields.io/badge/BuildingBlocks-NuGet-512bd4?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/SyedBilal1/BuildingBlocks)
-[![Solar Planner](https://img.shields.io/badge/Solar_Planner-App-0d9488?style=for-the-badge&logo=leaflet&logoColor=white)](https://solar-system-latest.onrender.com)
+<p align="center">
+  <a href="https://syedbilal1.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg">
+      <img alt="Interactive Profile" src="./assets/btn-portfolio-light.svg" height="50">
+    </picture>
+  </a>
+  <a href="https://github.com/SyedBilal1/AgentGovernance">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-agent-dark.svg">
+      <img alt="AgentGovernance" src="./assets/btn-agent-light.svg" height="50">
+    </picture>
+  </a>
+  <a href="https://github.com/SyedBilal1/BuildingBlocks">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blocks-dark.svg">
+      <img alt="BuildingBlocks" src="./assets/btn-blocks-light.svg" height="50">
+    </picture>
+  </a>
+  <a href="https://solar-system-latest.onrender.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-solar-dark.svg">
+      <img alt="Solar Planner" src="./assets/btn-solar-light.svg" height="50">
+    </picture>
+  </a>
+</p>
 
 </div>
 
@@ -23,7 +43,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img alt="Core Engineering Stack" src="./assets/stack-light.svg" width="100%">
+  <img alt="Core Engineering Stack & Workstation" src="./assets/stack-light.svg" width="100%">
 </picture>
 
 <br/>
@@ -41,11 +61,12 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/SyedBilal1/AgentGovernance"><strong>AgentGovernance</strong></a> ·
-  <a href="https://github.com/SyedBilal1/BuildingBlocks"><strong>BuildingBlocks</strong></a> ·
-  <a href="https://solar-system-latest.onrender.com"><strong>Solar Planner</strong></a> ·
-  <a href="https://syedbilal1.github.io"><strong>Interactive Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/syedbilal1"><strong>LinkedIn</strong></a> ·
-  <a href="https://www.youtube.com/@gisdevops7665"><strong>YouTube</strong></a> ·
+  <a href="https://github.com/SyedBilal1/AgentGovernance"><strong>AgentGovernance</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/SyedBilal1/BuildingBlocks"><strong>BuildingBlocks</strong></a> &nbsp;·&nbsp;
+  <a href="https://solar-system-latest.onrender.com"><strong>Solar Planner</strong></a> &nbsp;·&nbsp;
+  <a href="https://syedbilal1.github.io"><strong>Interactive Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/syedbilal1"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@gisdevops7665"><strong>YouTube</strong></a> &nbsp;·&nbsp;
+  <a href="https://bit.ly/sbilal"><strong>Website</strong></a> &nbsp;·&nbsp;
   <a href="mailto:bilal_sh@msn.com"><strong>Email</strong></a>
 </p>
