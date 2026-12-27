@@ -49,6 +49,13 @@
 <br/>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img alt="2026 Contribution & PR Snapshot" src="./assets/activity-light.svg" width="100%">
+</picture>
+
+<br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <img alt="Core Engineering Stack, GIS & Workstation" src="./assets/stack-light.svg" width="100%">
 </picture>
